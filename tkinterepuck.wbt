@@ -1,0 +1,34 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.3927214326827175 -0.09178741339583069 0.9150655424906659 3.5629923361318143
+  position 1.529097466114381 0.6109488069410133 1.3959972036799306
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+}
+E-puck {
+  hidden position_0_0 24.44549746477571
+  hidden position_0_1 25.411592575209347
+  hidden translation_1 0 0.026 0.02
+  hidden rotation_1 0 -1 0 0.6872437639426368
+  hidden translation_2 0 -0.026 0.02
+  hidden rotation_2 0 1 0 0.2788513464910014
+  translation 0.13352066325324322 0.6033968339029975 -6.395741575545254e-05
+  rotation -0.0003288967368396596 0.00019812032843967878 -0.9999999262876332 -2.0572537523829926
+  controller "tkintwewpuck"
+  camera_width 800
+  camera_height 600
+  camera_antiAliasing TRUE
+}
